@@ -3,18 +3,15 @@ project:
   output-dir: docs
 
 website:
-  title: "Final"
+  title: "Denver Urban Gardens"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: brite
     css: styles.css
     toc: true
 

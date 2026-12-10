@@ -1,5 +1,19 @@
 ---
-title: "Final"
+title: "Denver Urban Gardens"
+image: DUG.png
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links: 
+    - text: Denver Urban Gardens
+      href: https://dug.org/
+    - text: Garden Directory
+      href: https://dug.org/gardens-food-forests/community-gardens/garden-map/
+    - text: Community Seed Distribution System
+      href: https://dug.org/food-access-programs/community-seed-distribution/
+    - text: Learn with DUG
+      href: https://dug.org/learn/
 ---
 
 This is a Quarto website.
