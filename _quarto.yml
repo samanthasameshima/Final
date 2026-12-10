@@ -12,8 +12,7 @@ website:
 format:
   html:
     theme: brite
-    css: styles.css
+    # css: styles.css
     toc: true
 
 editor: visual
-
