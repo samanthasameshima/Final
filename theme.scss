@@ -1,0 +1,68 @@
+/*-- scss:defaults --*/
+
+$white: #fff;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+$black: #000;
+$primary: #014421;
+$secondary: #8fbc8f;
+$tertiary: #d0f0c0;
+
+$body-color: $gray-800;
+
+$font-family-sans-serif: "Century Gothic", "Cambria", "Georgia", sans-serif;
+
+/*-- scss:rules --*/
+
+.btn-tertiary {
+  background-color: $tertiary;
+  border-color: $tertiary;
+  color: $gray-900;
+}
+
+.btn-tertiary:hover,
+.btn-tertiary:focus,
+.btn-tertiary:active {
+  background-color: darken($tertiary, 8%);
+  border-color: darken($tertiary, 8%);
+  color: $gray-900;
+}
+
+.btn-outline-tertiary {
+  color: darken($tertiary, 30%);
+  border-color: $tertiary;
+}
+
+.btn-outline-tertiary:hover {
+  background-color: $tertiary;
+  color: $gray-900;
+}
+
+.text-tertiary { color: $tertiary !important; }
+.bg-tertiary { background-color: $tertiary !important; }
+
+.btn-solid {
+  @extend .btn;
+}
+
+@each $name, $color in (
+  "primary": $primary,
+  "accent": $tertiary,
+  "secondary": $secondary,
+  "success": $success,
+  "info": $info,
+  "warning": $warning,
+  "danger": $danger,
+  "inverse": $gray-900
+) {
+  .btn-solid.theme-#{$name} {
+    @include button-variant($color, $color);
+  }
+}

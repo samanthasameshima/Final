@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "wedontwaste.html",
+    "href": "wedontwaste.html",
+    "title": "We Don’t Waste",
+    "section": "",
+    "text": "We Don’t Waste is a partner non-profit to DUG! Started in 2009, We Don’t Waste works to reduce hunger and food waste in the Denver area by recovering quality, unused food from the food industry where they deliver it to food pantries, soup kitchens, shelters, and more. They have an education team that works with DUG at various events all over Denver. They teach children about food waste, how to reduce their food waste, and how to properly dispose of it. So far, they have saved 280,000,000 servings of food!\nBelow is a graph showing what food they have saved!"
+  },
+  {
+    "objectID": "wedontwaste.html#about-we-dont-waste",
+    "href": "wedontwaste.html#about-we-dont-waste",
+    "title": "We Don’t Waste",
+    "section": "",
+    "text": "We Don’t Waste is a partner non-profit to DUG! Started in 2009, We Don’t Waste works to reduce hunger and food waste in the Denver area by recovering quality, unused food from the food industry where they deliver it to food pantries, soup kitchens, shelters, and more. They have an education team that works with DUG at various events all over Denver. They teach children about food waste, how to reduce their food waste, and how to properly dispose of it. So far, they have saved 280,000,000 servings of food!\nBelow is a graph showing what food they have saved!"
+  },
+  {
+    "objectID": "wedontwaste.html#my-experience-with-we-dont-waste",
+    "href": "wedontwaste.html#my-experience-with-we-dont-waste",
+    "title": "We Don’t Waste",
+    "section": "My experience with We Don’t Waste",
+    "text": "My experience with We Don’t Waste\nI wish I had more photos but some of my favorite memories include visiting CSU Spur for their “2ndSaturday” event, working with an elementary school and teaching them about herbs, and visiting a school that had an outdoor climbing wall courtesy of DPR!\nWorking at CSU Spur was one of my very first tabling event with DUG. There were about 200 kids that had stopped by our table as part of a three-part activity with We Don’t Waste and Slow Foods. They had to move through the other organizations in order to move on to the DUG table where a prize table was waiting. The activity we had was planting a teeny-tiny herb seed into just as tiny terracotta pots. At first we didn’t get many kids, but about an hour in a huge swarm stopped by. It was ridiculously chaotic but it was extremely rewarding when the kids beamed with excitement over their new plants!"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Food Focused Non-Profits in Denver",
+    "section": "",
+    "text": "Hello!\nI wanted to take this as an opportunity to talk about some non-profits that I worked with while working at Denver Urban Gardens through CSU Extension. Feel free to click any of the buttons on the left to learn more about each organization directly on their website. The buttons below dives into each organization and what my experiences were like working with them. I include some graphs and maps showcasing relevant information.\nDenver Urban Gardens We Don’t Waste Slow Food Denver\n```{=html} &lt;div class=\"d-flex gap-2 flex-wrap\"&gt;   &lt;a href=\"index.html\" class=\"btn-solid theme-primary\"&gt;Primary&lt;/a&gt;   &lt;a href=\"about.html\" class=\"btn-solid theme-accent\"&gt;Accent&lt;/a&gt;   &lt;a href=\"projects.html\" class=\"btn-solid theme-secondary\"&gt;Secondary&lt;/a&gt;   &lt;a href=\"contact.html\" class=\"btn-solid theme-success\"&gt;Success&lt;/a&gt;   &lt;a href=\"contact.html\" class=\"btn-solid theme-info\"&gt;Info&lt;/a&gt;   &lt;a href=\"contact.html\" class=\"btn-solid theme-warning\"&gt;Warning&lt;/a&gt;   &lt;a href=\"contact.html\" class=\"btn-solid theme-danger\"&gt;Danger&lt;/a&gt;   &lt;a href=\"contact.html\" class=\"btn-solid theme-inverse\"&gt;Inverse&lt;/a&gt; &lt;/div&gt; ```\n{.d-flex .gap-2 .flex-wrap} \n[Denver Urban Gardens](about.qmd){.btn .btn-primary} \n[We Don't Waste](wedontwaste.qmd){.btn .btn-secondary} \n[Slow Food Denver](slowfooddenver.qmd){.btn .btn-tertiary}\n\n\nRandom facts I learned while working at DUG"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Denver Urban Gardens",
+    "section": "",
+    "text": "Denver Urban Gardens started out as a grassroots movement back in the late 1970s. What started out to be a few gardeners and a group of local Hmong women, has now turned into the largest independent network of community gardens in the country. In 1985, DUG was formally incorporated as a 501(c)(3) non-profit organization to support Denver residents in creating sustainable, food-producing neighborhood community gardens. DUG now overseas 200 community gardens and food forests. These community gardens and food forests are located across 7 counties in the Greater Metro Denver area and can be found at schools in addition to neighborhoods.\nDU’s goals and missions are to provide access, skills, and resources to help people grow food in community and regenerate urban green spaces. They offer youth-programming, skill-building workshops for adults, community-centered events, volunteer workdays, free and reduced-cost seeds and seedlings, and compost training.\nBelow is a map with all community gardens in Denver. The green dots represent DUG operated gardens while the orange dots represent all other gardens operated by another organization."
+  },
+  {
+    "objectID": "about.html#about-denver-urban-gardens",
+    "href": "about.html#about-denver-urban-gardens",
+    "title": "Denver Urban Gardens",
+    "section": "",
+    "text": "Denver Urban Gardens started out as a grassroots movement back in the late 1970s. What started out to be a few gardeners and a group of local Hmong women, has now turned into the largest independent network of community gardens in the country. In 1985, DUG was formally incorporated as a 501(c)(3) non-profit organization to support Denver residents in creating sustainable, food-producing neighborhood community gardens. DUG now overseas 200 community gardens and food forests. These community gardens and food forests are located across 7 counties in the Greater Metro Denver area and can be found at schools in addition to neighborhoods.\nDU’s goals and missions are to provide access, skills, and resources to help people grow food in community and regenerate urban green spaces. They offer youth-programming, skill-building workshops for adults, community-centered events, volunteer workdays, free and reduced-cost seeds and seedlings, and compost training.\nBelow is a map with all community gardens in Denver. The green dots represent DUG operated gardens while the orange dots represent all other gardens operated by another organization."
+  },
+  {
+    "objectID": "about.html#my-experience-at-denver-urban-gardens",
+    "href": "about.html#my-experience-at-denver-urban-gardens",
+    "title": "Denver Urban Gardens",
+    "section": "My experience at Denver Urban Gardens",
+    "text": "My experience at Denver Urban Gardens\nMy Americorps term started this past April and ended in November, which is not very typical as in previous years Americorps members will serve 9 months instead of 7. My first few big projects was assisting Anyssa, DUG’s Food Sovereignty and Access manager, with the annual Spring Plant Sale. It was super intense as the event ran during Mother’s Day weekend. It was hosted at the Denver Parks and Recreation greenhouse, where our plants were also grown and stored. I have plenty of fond memories in the events leading up to and during the plant sale. It was my first exposure to assisting in planning a big event. I learned so much about event setup, the amount of communication needed for both our team and the public in terms of marketing, anticipating what customers might have questions about, how to pivot if a plan didn’t go according to plan, and about plants in general! Prior to this experience, my gardening knowledge and experience was quite minimal.\nSome other favorite memories I have are attending educational workshops, assisting the youth ed department with their classes, participating in tabling events in venues all over Denver, our Grow A Garden program (where I worked two 12-hour days back-to-back), attending my first gala (a DUG fundraising event), and partaking in workdays at new and older gardens!\n\nPicture Gallery\n\n\n\n\n\n\nDUG Executive Director at a herb workshop\n\n\n\n\n\n\n\nMy family at one of the workshop\n\n\n\n\n\n\n\n\n\nCollecting Seeds\n\n\n\n\n\nLara’s tea and herb workshop\n\n\n\n\n\n\n\nMartinez Park on a cloudy day\n\n\n\n\n\nDUG Gala\n\n\n\n\n\n\n\n\n\nFriend!\n\n\n\n\n\n\n\nWorkshop"
+  },
+  {
+    "objectID": "slowfooddenver.html",
+    "href": "slowfooddenver.html",
+    "title": "Slow Food Denver",
+    "section": "",
+    "text": "Founded in 2001, Slow Food Denver is committed to creating a more and just sustainable food system, while celebrating and educating folks about the joys of local food. They focus on providing educational opportunities for all, supporting efforts in food equity through volunteer coordination towards underserved communities, and working in advocacy through policy work to build a fair and resilient local food system.\nThe chart below shows their impact from 2017, however, I can 100% confirm that they support several communities through their work."
+  },
+  {
+    "objectID": "slowfooddenver.html#about-slow-food-denver",
+    "href": "slowfooddenver.html#about-slow-food-denver",
+    "title": "Slow Food Denver",
+    "section": "",
+    "text": "Founded in 2001, Slow Food Denver is committed to creating a more and just sustainable food system, while celebrating and educating folks about the joys of local food. They focus on providing educational opportunities for all, supporting efforts in food equity through volunteer coordination towards underserved communities, and working in advocacy through policy work to build a fair and resilient local food system.\nThe chart below shows their impact from 2017, however, I can 100% confirm that they support several communities through their work."
+  },
+  {
+    "objectID": "slowfooddenver.html#growing-numbers",
+    "href": "slowfooddenver.html#growing-numbers",
+    "title": "Slow Food Denver",
+    "section": "Growing numbers!",
+    "text": "Growing numbers!\nA youth program that they offer is their Seed to Plate program! This program teaches and gives access to nutritious food, cooking, and gardening skills. Below is a chart tracking their growth since 2021. I used this statement from their website “Seed to Plate has grown exponentially, continuing to serve more students each year. Since 2021, the youth education program has see a 50% growth rate year over year (CAGR) in sites we are serving, with an overall 227.78% growth rate within that time frame. The program has also seen a 211% growth rate in student enrollment and 227.8% increase in classes held, within those three years”. I used this information to plot what that growth may have looked like between 2021-2024."
+  },
+  {
+    "objectID": "slowfooddenver.html#my-experience",
+    "href": "slowfooddenver.html#my-experience",
+    "title": "Slow Food Denver",
+    "section": "My experience",
+    "text": "My experience\nSimilar to We Don’t Waste, I worked with them mostly at tabling events at schools or other youth events. At the CSU Spur event, their table was dedicated to making shelf stable lentil soup, teaching children about quick and easy, as well as equally nutritious, meals. At another event at an elementary school, they brought in popcorn that was coated in herbs that aren’t necessarily traditional to popcorn seasonings. They taught the students about herbs and the power of flavor in healthy snacks! It was very delicious and I sometimes crave that very popcorn."
+  }
+]

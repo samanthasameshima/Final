@@ -1,25 +1,27 @@
 ---
-title: "Denver Urban Gardens"
-image: DUG.png
+title: "Food Focused Non-Profits in Denver"
+image: images/me.jpg
 about:
   template: trestles
   image-shape: rounded
   image-width: 15em
-  links: 
-    - text: Denver Urban Gardens
-      href: https://dug.org/
-    - text: Garden Directory
-      href: https://dug.org/gardens-food-forests/community-gardens/garden-map/
-    - text: Community Seed Distribution System
-      href: https://dug.org/food-access-programs/community-seed-distribution/
-    - text: Learn with DUG
-      href: https://dug.org/learn/
 ---
 
-This is a Quarto website.
+### Hello!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I wanted to take this as an opportunity to talk about some non-profits that I worked with while working at Denver Urban Gardens through CSU Extension. Feel free to click any of the buttons on the left to learn more about each organization directly on their website. The buttons below dives into each organization and what my experiences were like working with them. I include some graphs and maps showcasing relevant information.
 
-```{r}
-1 + 1
+[Denver Urban Gardens](about.qmd){.btn .btn-primary} [We Don't Waste](wedontwaste.qmd){.btn .btn-secondary} [Slow Food Denver](slowfooddenver.qmd){.btn .btn-tertiary}
+
+```         
+```{=html} <div class="d-flex gap-2 flex-wrap">   <a href="index.html" class="btn-solid theme-primary">Primary</a>   <a href="about.html" class="btn-solid theme-accent">Accent</a>   <a href="projects.html" class="btn-solid theme-secondary">Secondary</a>   <a href="contact.html" class="btn-solid theme-success">Success</a>   <a href="contact.html" class="btn-solid theme-info">Info</a>   <a href="contact.html" class="btn-solid theme-warning">Warning</a>   <a href="contact.html" class="btn-solid theme-danger">Danger</a>   <a href="contact.html" class="btn-solid theme-inverse">Inverse</a> </div> ```
 ```
+
+```         
+{.d-flex .gap-2 .flex-wrap} 
+[Denver Urban Gardens](about.qmd){.btn .btn-primary} 
+[We Don't Waste](wedontwaste.qmd){.btn .btn-secondary} 
+[Slow Food Denver](slowfooddenver.qmd){.btn .btn-tertiary}
+```
+
+### Random facts I learned while working at DUG

@@ -1,19 +1,30 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - images/
 
 website:
-  title: "Denver Urban Gardens"
+  title: "Food Focused Non-Profits in Denver"
   navbar:
+    background: primary
     left:
-      - href: index.qmd
-        text: Home
+      - href: about.qmd
+        text: Denver Urban Gardens
+      - href: wedontwaste.qmd
+        text: We Don't Waste
+      - href: slowfooddenver.qmd
+        text: Slow Food Denver
+  search: true
 
 format:
   html:
     theme: 
       - brite
-      - styles.css
-    toc: true
-
-editor: visual
+      - theme.scss
+    page-layout: article
+    grid:
+      sidebar-width: 250px
+      body-width: 800px
+      margin-width: 250px
+      gutter-width: 1.5rem

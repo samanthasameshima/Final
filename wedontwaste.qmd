@@ -1,0 +1,44 @@
+---
+title: "We Don't Waste" 
+about:
+  template: trestles  
+  image: images/WDW.svg
+  image-shape: rounded   
+  image-width: 15em 
+---
+
+## About We Don't Waste
+
+We Don't Waste is a partner non-profit to DUG! Started in 2009, We Don't Waste works to reduce hunger and food waste in the Denver area by recovering quality, unused food from the food industry where they deliver it to food pantries, soup kitchens, shelters, and more. They have an education team that works with DUG at various events all over Denver. They teach children about food waste, how to reduce their food waste, and how to properly dispose of it. So far, they have saved 280,000,000 servings of food!
+
+Below is a graph showing what food they have saved!
+
+```{r}
+#| label: garden-table
+#| echo: false
+#| message: false
+
+library(readr)
+foodsaved <- read_csv("data/We Don't Waste.csv")
+
+library(ggplot2)
+
+servings <- data.frame(
+  Type = c("Produce", "Bakery", "Shelf-stable", "Dairy", "Protein", "Prepared Food"),
+  Servings = c(92196257, 20498486, 60930928, 23621107, 16135069, 7225293)
+)
+
+ggplot(servings, aes(x = reorder(Type, Servings), y = Servings / 1e6)) +
+  geom_col(fill = "darkgreen") +
+  geom_text(aes(label = round(Servings / 1e6, 1)), hjust = -0.2) +
+  coord_flip() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(title = "Servings by type (millions)", x = NULL, y = "Servings (millions)") +
+  theme_minimal()
+```
+
+## My experience with We Don't Waste
+
+I wish I had more photos but some of my favorite memories include visiting CSU Spur for their "2ndSaturday" event, working with an elementary school and teaching them about herbs, and visiting a school that had an outdoor climbing wall courtesy of DPR!
+
+Working at CSU Spur was one of my very first tabling event with DUG. There were about 200 kids that had stopped by our table as part of a three-part activity with We Don't Waste and Slow Foods. They had to move through the other organizations in order to move on to the DUG table where a prize table was waiting. The activity we had was planting a teeny-tiny herb seed into just as tiny terracotta pots. At first we didn't get many kids, but about an hour in a huge swarm stopped by. It was ridiculously chaotic but it was extremely rewarding when the kids beamed with excitement over their new plants!

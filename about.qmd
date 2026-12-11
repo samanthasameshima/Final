@@ -1,9 +1,103 @@
 ---
-title: "About"
+title: "Denver Urban Gardens" 
+about:
+  template: trestles   
+  image: images/DUG Logo.png
+  image-shape: rounded   
+  image-width: 15em 
 ---
 
-About this site
+## About Denver Urban Gardens
+
+Denver Urban Gardens started out as a grassroots movement back in the late 1970s. What started out to be a few gardeners and a group of local Hmong women, has now turned into the largest independent network of community gardens in the country. In 1985, DUG was formally incorporated as a 501(c)(3) non-profit organization to support Denver residents in creating sustainable, food-producing neighborhood community gardens. DUG now overseas 200 community gardens and food forests. These community gardens and food forests are located across 7 counties in the Greater Metro Denver area and can be found at schools in addition to neighborhoods.
+
+DU's goals and missions are to provide access, skills, and resources to help people grow food in community and regenerate urban green spaces. They offer youth-programming, skill-building workshops for adults, community-centered events, volunteer workdays, free and reduced-cost seeds and seedlings, and compost training.
+
+Below is a map with all community gardens in Denver. The green dots represent DUG operated gardens while the orange dots represent all other gardens operated by another organization.
+
+```{0}
+#| label: setup
+#| include: false
+install.packages("sf")
+install.packages("dplyr")
+install.packages("leaflet")
+install.packages("ggplot2")
+```
 
 ```{r}
-1 + 1
+#| label: prep-data
+#| include: false
+
+library(readr)
+gardens <- read_csv("data/denvergardens.csv")
+head(gardens)
+
+library(leaflet)
+library(dplyr)
+
+gardens <- gardens |>
+  mutate(Group = if_else(`Primary Operator` == "Denver Urban Gardens",
+                         "Denver Urban Gardens", "Other"))
+
+n_dug   <- sum(gardens$Group == "Denver Urban Gardens")
+n_other <- sum(gardens$Group == "Other")
+
+pal <- colorFactor(
+  palette = c("Denver Urban Gardens" = "darkgreen", "Other" = "orange"),
+  domain = gardens$Group
+)
 ```
+
+```{r}
+#| label: dug-map
+#| echo: false
+
+leaflet(gardens) |>
+  addTiles() |>
+  addCircleMarkers(
+    lng = ~Longitude, lat = ~Latitude,
+    radius = 6,
+    color = ~pal(Group),
+    fillColor = ~pal(Group),
+    fillOpacity = 0.8,
+    popup = ~Name
+  ) |>
+  addLegend(
+    colors = c("darkgreen", "orange"),
+    labels = c(paste0("Denver Urban Gardens (", n_dug, ")"),
+               paste0("Other (", n_other, ")")),
+    title = "Operator"
+  )
+```
+
+## My experience at Denver Urban Gardens
+
+My Americorps term started this past April and ended in November, which is not very typical as in previous years Americorps members will serve 9 months instead of 7. My first few big projects was assisting Anyssa, DUG's Food Sovereignty and Access manager, with the annual Spring Plant Sale. It was super intense as the event ran during Mother's Day weekend. It was hosted at the Denver Parks and Recreation greenhouse, where our plants were also grown and stored. I have plenty of fond memories in the events leading up to and during the plant sale. It was my first exposure to assisting in planning a big event. I learned so much about event setup, the amount of communication needed for both our team and the public in terms of marketing, anticipating what customers might have questions about, how to pivot if a plan didn't go according to plan, and about plants in general! Prior to this experience, my gardening knowledge and experience was quite minimal.
+
+Some other favorite memories I have are attending educational workshops, assisting the youth ed department with their classes, participating in tabling events in venues all over Denver, our Grow A Garden program (where I worked two 12-hour days back-to-back), attending my first gala (a DUG fundraising event), and partaking in workdays at new and older gardens!
+
+### Picture Gallery
+
+::: {layout-ncol="2"}
+![DUG Executive Director at a herb workshop](images/DUG%20ED.jpeg)
+
+![My family at one of the workshop](images/Fam%20at%20work.jpeg)
+:::
+
+::: layout-ncol=2
+![Collecting Seeds](images/Seed%20collection.jpeg)
+
+![Lara's tea and herb workshop](images/Lara%20TG.jpeg)
+:::
+
+::: layout-ncol=2
+![Martinez Park on a cloudy day](images/Martinez%20Park.jpeg)
+
+![DUG Gala](images/DUG%20Gala.jpeg)
+:::
+
+::: {layout-ncol="2"}
+![Friend!](images/Friend!.jpeg)
+
+![Workshop](images/Workshop.jpeg)
+:::
