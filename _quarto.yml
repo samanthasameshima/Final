@@ -8,7 +8,10 @@ website:
   title: "Food Focused Non-Profits in Denver"
   navbar:
     background: primary
+    foreground: "#FFFFF0"
     left:
+      - href: index.qmd
+        text: Home
       - href: about.qmd
         text: Denver Urban Gardens
       - href: wedontwaste.qmd
@@ -22,9 +25,11 @@ format:
     theme: 
       - brite
       - theme.scss
-    page-layout: article
+    toc: true
+    toc-location: right
+    toc-title: "What's on this page"
+    toc-depth: 3
     grid:
-      sidebar-width: 250px
-      body-width: 800px
+      body-width: 1000px
       margin-width: 250px
       gutter-width: 1.5rem

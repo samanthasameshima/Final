@@ -1,5 +1,8 @@
 ---
 title: "We Don't Waste" 
+subtitle: "Address: 6090 E 39th Ave, Denver, CO 80207 
+
+            Contact Information: info@wedontwaste.org or 720-443-6113"
 about:
   template: trestles  
   image: images/WDW.svg

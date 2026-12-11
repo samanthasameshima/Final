@@ -14,12 +14,17 @@ $black: #000;
 $primary: #014421;
 $secondary: #8fbc8f;
 $tertiary: #d0f0c0;
+$body-bg: #FFFFF0;
 
 $body-color: $gray-800;
 
 $font-family-sans-serif: "Century Gothic", "Cambria", "Georgia", sans-serif;
 
 /*-- scss:rules --*/
+.quarto-title .subtitle {
+  font-size: 1rem;
+  font-style: italic;
+}
 
 .btn-tertiary {
   background-color: $tertiary;

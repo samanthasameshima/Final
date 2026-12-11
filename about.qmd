@@ -1,5 +1,8 @@
 ---
-title: "Denver Urban Gardens" 
+title: "Denver Urban Gardens"
+subtitle: "Address: 1031 33rd St, Denver, CO 80205
+
+            Contact Information: dirt@dug.org or 303-292-9900"
 about:
   template: trestles   
   image: images/DUG Logo.png

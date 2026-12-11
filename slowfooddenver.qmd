@@ -1,5 +1,8 @@
 ---
 title: "Slow Food Denver" 
+subtitle: "Address: 1951 Wazee Street Suite #220, Denver, CO 80202 
+
+            Contact Information: info@slowfooddenver.org or 303-900-8609"
 about:
   template: trestles  
   image: images/SlowFoodDenver_logo2x.png
