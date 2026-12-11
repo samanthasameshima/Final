@@ -84,13 +84,13 @@ Some other favorite memories I have are attending educational workshops, assisti
 ![My family at one of the workshop](images/Fam%20at%20work.jpeg)
 :::
 
-::: layout-ncol=2
+::: {layout-ncol="2"}
 ![Collecting Seeds](images/Seed%20collection.jpeg)
 
 ![Lara's tea and herb workshop](images/Lara%20TG.jpeg)
 :::
 
-::: layout-ncol=2
+::: {layout-ncol="2"}
 ![Martinez Park on a cloudy day](images/Martinez%20Park.jpeg)
 
 ![DUG Gala](images/DUG%20Gala.jpeg)
