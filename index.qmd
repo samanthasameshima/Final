@@ -1,10 +1,18 @@
 ---
 title: "Food Focused Non-Profits in Denver"
+subtitle: "Food Justice is not just about feeding the hungry; it's about empowering communities and creating lasting changhe. - Leah Penniman"
 image: images/me.jpg
 about:
   template: trestles
   image-shape: rounded
   image-width: 15em
+  links:
+    - href: https://dug.org/
+      text: Denver Urban Gardens
+    - href: https://wedontwaste.org/
+      text: We Don't Waste
+    - href: https://slowfooddenver.org/
+      text: Slow Food Denver
 ---
 
 ### Hello!
@@ -14,7 +22,7 @@ I wanted to take this as an opportunity to talk about some non-profits that I wo
 ```{=html}
 <div class="d-flex gap-3 flex-wrap">
   <a href="about.html" class="btn btn-primary">Denver Urban Gardens</a>
-  <a href="wedontwaste.html" class="btn btn-secondary">We Don't Waste</a>
-  <a href="slowfooddenver.html" class="btn btn-tertiary">Slow Food Denver</a>
+  <a href="wedontwaste.html" class="btn btn-tertiary">We Don't Waste</a>
+  <a href="slowfooddenver.html" class="btn btn-secondary">Slow Food Denver</a>
 </div>
 ```

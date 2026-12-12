@@ -82,13 +82,13 @@ Some other favorite memories I have are attending educational workshops, assisti
 ### Picture Gallery
 
 ::: {layout-ncol="2"}
-![DUG Executive Director at a herb workshop](images/DUG%20ED.jpeg)
+![DUG's Executive Director at a herb workshop](images/DUG%20ED.jpeg)
 
-![My family at one of the workshop](images/Fam%20at%20work.jpeg)
+![My family at one of the workshops](images/Fam%20at%20work.jpeg)
 :::
 
 ::: {layout-ncol="2"}
-![Collecting Seeds](images/Seed%20collection.jpeg)
+![Collecting seeds!](images/Seed%20collection.jpeg)
 
 ![Lara's tea and herb workshop](images/Lara%20TG.jpeg)
 :::
@@ -96,11 +96,11 @@ Some other favorite memories I have are attending educational workshops, assisti
 ::: {layout-ncol="2"}
 ![Martinez Park on a cloudy day](images/Martinez%20Park.jpeg)
 
-![DUG Gala](images/DUG%20Gala.jpeg)
+![DUG's Gather 'Round Gala](images/DUG%20Gala.jpeg)
 :::
 
 ::: {layout-ncol="2"}
 ![Friend!](images/Friend!.jpeg)
 
-![Workshop](images/Workshop.jpeg)
+![Preservation workshop with Paula Thomas from Grappolo Food & Wine](images/Workshop.jpeg)
 :::
